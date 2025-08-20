@@ -62,6 +62,58 @@ class SimplePage extends StatelessWidget {
             ),
           ),
 
+          // TEXTO DEBAJO DE LA IMAGEN
+
+          Padding(
+            padding: const EdgeInsets.only(left: 24.0, right: 24.0, bottom: 12.0, top: 4.0),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+
+                // DESCRIPCION IMAGEN
+
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: const [
+                      Text(
+                        'yo jugando frigod en la escuela',
+                        style: TextStyle(
+                          fontWeight: FontWeight.bold,
+                          fontSize: 18,
+                        ),
+                        textAlign: TextAlign.left,
+                      ),
+                      SizedBox(height: 2),
+                      Text(
+                        'WAZAAAAAAAAAAAAAAA',
+                        style: TextStyle(
+                          color: Colors.grey,
+                          fontSize: 14,
+                        ),
+                        textAlign: TextAlign.left,
+                      ),
+                    ],
+                  ),
+                ),
+                // RATING
+                Row(
+                  children: const [
+                    Icon(Icons.star, color: Colors.amber, size: 24),
+                    SizedBox(width: 4),
+                    Text(
+                      '5.1',
+                      style: TextStyle(
+                        fontWeight: FontWeight.bold,
+                        fontSize: 16,
+                      ),
+                    ),
+                  ],
+                ),
+              ],
+            ),
+          ),
+
           //ICONOS
 
           Padding(
